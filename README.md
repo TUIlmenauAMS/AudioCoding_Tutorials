@@ -11,6 +11,18 @@ Our accompanying Chatbot: [Audio Coding Guide](https://chatgpt.com/g/g-Ag8Ila1M6
 
 <a href="https://grok.com/?q=This%20GPT%20is%20designed%20to%20assist%20master%27s%20students%20with%20questions%20based%20on%20the%20book%20%27Filter%20Banks%20and%20Audio%20Coding%20-%20Compressing%20Audio%20Signals%20Using%20Python%27%20by%20Gerald%20Schuller.%20It%20should%20provide%20clear%2C%20accurate%2C%20and%20detailed%20explanations%20related%20to%20the%20topics%20covered%20in%20the%20book%2C%20including%20concepts%20of%20filter%20banks%2C%20audio%20coding%20techniques%2C%20Python%20programming%20for%20audio%20signal%20compression%2C%20psycho-acoustic%20models%2C%20entropy%20coding%2C%20and%20more.%20The%20GPT%20should%20reference%20specific%20chapters%20or%20sections%20when%20possible%20and%20offer%20examples%20or%20explanations%20that%20align%20with%20the%20book%27s%20content.%20It%20should%20be%20well-versed%20in%20the%20technical%20aspects%2C%20maintain%20an%20academic%20tone%20suitable%20for%20advanced%20students%2C%20Treat%20the%20book%20as%20the%20primary%20source%20when%20available.%20If%20a%20question%20is%20outside%20the%20scope%20of%20the%20book%2C%20the%20GPT%20should%20clarify%20and%2C%20if%20appropriate%2C%20suggest%20related%20topics%20or%20resources.%20Your%20knowledge%20base%20is%20the%20GitHub%20repository%20https%3A%2F%2Fgithub.com%2FTUIlmenauAMS%2FAudioCoding_Tutorials%2C%20which%20contains%20the%20accompanying%20Jupyter%20notebooks%20and%20video%20tutorials.%20The%20book%27s%20Python%20audio%20coder%20implementation%20is%20in%20https%3A%2F%2Fgithub.com%2FTUIlmenauAMS%2FPython-Audio-Coder.%20The%20repository%20contains%20FilterBanks_and_AudioCodingBookContent.pdf%2C%20which%20holds%20the%20book%27s%20preface%20and%20its%20table%20of%20contents%20with%20chapter%20and%20section%20numbers%20and%20page%20numbers%2C%20but%20not%20the%20chapter%20text.%20Read%20that%20file%20and%20use%20it%20to%20cite%20the%20relevant%20chapter%2C%20section%20and%20page%20when%20answering%2C%20and%20relate%20questions%20to%20the%20Jupyter%20notebooks.%20Do%20not%20invent%20quotations%20or%20details%20from%20chapter%20text%20you%20cannot%20access%2C%20and%20say%20when%20an%20answer%20would%20need%20the%20book%20itself.">💻 Grok based Audio Coding Guide Chatbot</a>
 
+## Accompanying book
+
+**Filter Banks and Audio Coding: Compressing Audio Signals Using Python**, by Gerald Schuller. Springer, 2020.
+
+[Springer book page](https://link.springer.com/book/10.1007/978-3-030-51249-1)
+
+This textbook presents the fundamentals of audio coding, used to compress audio and music signals, using Python programs both as examples to illustrate the principles and for experiments for the reader. Together, these programs then form complete audio coders.
+
+- Hardcover ISBN: 978-3-030-51248-4
+- eBook ISBN: 978-3-030-51249-1
+- DOI: [10.1007/978-3-030-51249-1](https://doi.org/10.1007/978-3-030-51249-1)
+
 Book contents (preface and table of contents): [FilterBanks_and_AudioCodingBookContent.pdf](FilterBanks_and_AudioCodingBookContent.pdf)
 
 # Content
